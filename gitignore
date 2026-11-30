@@ -1,0 +1,4 @@
+server/voice.wav
+server/library/
+__pycache__/
+venv/
